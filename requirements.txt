@@ -1,0 +1,8 @@
+# Qwen activation extraction and Bayesian Gaussian HMM
+# Python 3.10+ recommended.
+# For CUDA, install the PyTorch build appropriate for your GPU first.
+numpy>=1.26,<3
+scipy>=1.11,<2
+torch>=2.2,<3
+transformers>=4.45,<5
+accelerate>=0.34,<2
